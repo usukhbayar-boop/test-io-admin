@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шалгалтын дүнгүүд</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">Шалгалтын Админ</div>
+      <ul class="sidebar-nav">
+        <li><a href="dashboard.html">Хянах самбар</a></li>
+        <li><a href="course.html">Хичээлүүд</a></li>
+        <li><a href="#" onclick="logout(); return false;">Гарах</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <div class="page-header">
+        <h1 id="results-title">Шалгалтын дүнгүүд</h1>
+        <a href="course.html" class="btn btn--secondary">Хичээлүүд рүү буцах</a>
+      </div>
+
+      <div id="results-container"></div>
+
+      <div class="pagination">
+        <button class="btn btn--sm btn--outline" id="prev-btn" disabled>Өмнөх</button>
+        <span id="page-info"></span>
+        <button class="btn btn--sm btn--outline" id="next-btn" disabled>Дараах</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/results.js"></script>
+</body>
+</html>

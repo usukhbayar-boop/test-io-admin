@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хянах самбар</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">Шалгалтын Админ</div>
+      <ul class="sidebar-nav">
+        <li><a href="dashboard.html" class="active">Хянах самбар</a></li>
+        <li><a href="course.html">Хичээлүүд</a></li>
+        <li><a href="#" onclick="logout(); return false;">Гарах</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <div class="dashboard-welcome">
+        <h1>Хянах самбар</h1>
+        <p>Тавтай морил, Админ. Хичээлүүд болон шалгалтын дүнгүүдийг доороос удирдана уу.</p>
+      </div>
+
+      <div class="dashboard-cards">
+        <a href="course.html" class="dash-card" style="text-decoration:none;color:inherit;">
+          <h3>Хичээлүүд</h3>
+          <p>Хичээлүүд болон шалгалтын асуултуудыг үүсгэх, засах, удирдах.</p>
+          <span class="btn btn--sm">Хичээлүүд руу очих</span>
+        </a>
+        <a href="course.html" class="dash-card" style="text-decoration:none;color:inherit;">
+          <h3>Шалгалтын дүнгүүд</h3>
+          <p>Суралцагчдын шалгалтын оноо, гүйцэтгэлийг хичээл тус бүрээр харах.</p>
+          <span class="btn btn--sm btn--outline">Дүнгүүд харах</span>
+        </a>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script>requireAuth();</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ нэвтрэх</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="login-wrapper">
+    <div class="login-card">
+      <h1>Админ нэвтрэх</h1>
+      <p id="login-error" class="login-error"></p>
+      <form id="login-form" class="form">
+        <label class="form-label">
+          Нэвтрэх нэр
+          <input type="text" name="username" class="form-input" placeholder="admin" autocomplete="username" required>
+        </label>
+        <label class="form-label">
+          Нууц үг
+          <input type="password" name="password" class="form-input" placeholder="••••••••" autocomplete="current-password" required>
+        </label>
+        <button type="submit" class="btn" style="width:100%;justify-content:center;">Нэвтрэх</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

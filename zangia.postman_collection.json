@@ -1,0 +1,379 @@
+{
+  "info": {
+    "_postman_id": "99f63795-f2af-4d1e-98ef-4cdcc2d29e75",
+    "name": "zangia",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "14118529",
+    "_collection_link": "https://go.postman.co/collection/14118529-99f63795-f2af-4d1e-98ef-4cdcc2d29e75?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "course crud",
+      "item": [
+        {
+          "name": "ist",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3000/api/courses",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "courses"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "create",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjNjYmE0ZTBmLTk3ODEtNGM2Mi1hYmRiLTM5OWI2MjViN2ExNyIsImVtYWlsIjoiYWRtaW5AemFuZ2lhLmlvIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzczNzAzODU4LCJleHAiOjE3NzQzMDg2NTh9.iGmQKua5o5vu8RtUaAfJcaFgPjv9WP7jltOC0N0n-PU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "lesson 1",
+                  "type": "text",
+                  "uuid": "b67d5a69-284a-446a-824e-4330f02900ea"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "997c2063-90cb-4016-b0e5-51f1ae1301cd",
+                  "src": "/Users/usukh/Downloads/vest.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "localhost:3000/api/courses",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "courses"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjNjYmE0ZTBmLTk3ODEtNGM2Mi1hYmRiLTM5OWI2MjViN2ExNyIsImVtYWlsIjoiYWRtaW5AemFuZ2lhLmlvIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzczNzAzODU4LCJleHAiOjE3NzQzMDg2NTh9.iGmQKua5o5vu8RtUaAfJcaFgPjv9WP7jltOC0N0n-PU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "lesson #1 - 1",
+                  "type": "text",
+                  "uuid": "1d7f1992-777a-4158-9a6b-5e3b37aedd4c"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "e426488b-78a5-4fe2-8c11-f0b81b71595f",
+                  "src": "/Users/usukh/Downloads/images.webp"
+                }
+              ]
+            },
+            "url": {
+              "raw": "localhost:3000/api/courses/98460a6a-ba17-4cda-be0b-bc7df4cc6310",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "courses",
+                "98460a6a-ba17-4cda-be0b-bc7df4cc6310"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "remove",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjNjYmE0ZTBmLTk3ODEtNGM2Mi1hYmRiLTM5OWI2MjViN2ExNyIsImVtYWlsIjoiYWRtaW5AemFuZ2lhLmlvIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzczNzAzODU4LCJleHAiOjE3NzQzMDg2NTh9.iGmQKua5o5vu8RtUaAfJcaFgPjv9WP7jltOC0N0n-PU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"confirm\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/api/courses/e19e97d6-2d7e-49c4-8069-3b7866169b27",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "courses",
+                "e19e97d6-2d7e-49c4-8069-3b7866169b27"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "admin auth",
+      "item": [
+        {
+          "name": "admin auth",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"username\": \"admin\",\n    \"password\": \"admin123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/api/auth/admin/login",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "admin",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "admin question crud",
+      "item": [
+        {
+          "name": "get quetion by id",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjNjYmE0ZTBmLTk3ODEtNGM2Mi1hYmRiLTM5OWI2MjViN2ExNyIsImVtYWlsIjoiYWRtaW5AemFuZ2lhLmlvIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzczNzAzODU4LCJleHAiOjE3NzQzMDg2NTh9.iGmQKua5o5vu8RtUaAfJcaFgPjv9WP7jltOC0N0n-PU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3000/api/questions/course/98460a6a-ba17-4cda-be0b-bc7df4cc6310",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "questions",
+                "course",
+                "98460a6a-ba17-4cda-be0b-bc7df4cc6310"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "create",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjNjYmE0ZTBmLTk3ODEtNGM2Mi1hYmRiLTM5OWI2MjViN2ExNyIsImVtYWlsIjoiYWRtaW5AemFuZ2lhLmlvIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzczNzAzODU4LCJleHAiOjE3NzQzMDg2NTh9.iGmQKua5o5vu8RtUaAfJcaFgPjv9WP7jltOC0N0n-PU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "text-content",
+                  "value": "how many legs octopus has?",
+                  "type": "text",
+                  "uuid": "3ac2374d-ebeb-4ba7-a1fa-2e7908626a55"
+                },
+                {
+                  "key": "answers",
+                  "value": "[{\"text\": \"Correct answer\"}, {\"text\": \"Wrong answer 1\"}, {\"text\": \"Wrong answer 2\"}, {\"text\": \"Wrong answer 3\"}]",
+                  "type": "text",
+                  "uuid": "ec0b8f9c-5682-4176-b260-8170753507d6"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "92111c6c-c72f-4303-ac41-4c252eb1295e",
+                  "src": "/Users/usukh/Downloads/AAAABS8O_Na_NO4BpPhBr4mhbb3lqYsV4nG0m3jm1vaCvg7ICWbfeDyY4p_o2b7OXmjueVO6DPaTVgISRdmkA8Qeeg1mbGUO-JVVrOB2.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "localhost:3000/api/questions/course/98460a6a-ba17-4cda-be0b-bc7df4cc6310",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "questions",
+                "course",
+                "98460a6a-ba17-4cda-be0b-bc7df4cc6310"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjNjYmE0ZTBmLTk3ODEtNGM2Mi1hYmRiLTM5OWI2MjViN2ExNyIsImVtYWlsIjoiYWRtaW5AemFuZ2lhLmlvIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzczNzAzODU4LCJleHAiOjE3NzQzMDg2NTh9.iGmQKua5o5vu8RtUaAfJcaFgPjv9WP7jltOC0N0n-PU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "text-content",
+                  "value": "how many legs?",
+                  "type": "text",
+                  "uuid": "3ac2374d-ebeb-4ba7-a1fa-2e7908626a55"
+                },
+                {
+                  "key": "answers",
+                  "value": "[{\"text\": \"la la landr\"}, {\"text\": \"Wrong answer 1\"}, {\"text\": \"Wrong answer 2\"}, {\"text\": \"Wrong answer 3\"}]",
+                  "type": "text",
+                  "uuid": "ec0b8f9c-5682-4176-b260-8170753507d6"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "92111c6c-c72f-4303-ac41-4c252eb1295e",
+                  "src": "/Users/usukh/Downloads/1_WLyLbVSNBr-booXKl8yWQQ.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "localhost:3000/api/questions/fc586880-293d-4559-b40f-558a91615d6f",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "questions",
+                "fc586880-293d-4559-b40f-558a91615d6f"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "rremove",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjNjYmE0ZTBmLTk3ODEtNGM2Mi1hYmRiLTM5OWI2MjViN2ExNyIsImVtYWlsIjoiYWRtaW5AemFuZ2lhLmlvIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzczNzAzODU4LCJleHAiOjE3NzQzMDg2NTh9.iGmQKua5o5vu8RtUaAfJcaFgPjv9WP7jltOC0N0n-PU",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "localhost:3000/api/questions/fc586880-293d-4559-b40f-558a91615d6f",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "questions",
+                "fc586880-293d-4559-b40f-558a91615d6f"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
