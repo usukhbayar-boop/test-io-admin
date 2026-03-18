@@ -78,14 +78,14 @@ function getQueryParam(name) {
 // Require auth — redirect if no token
 function requireAuth() {
   if (!localStorage.getItem("admin_token")) {
-    window.location.href = "login.html";
+    window.location.href = "index.html";
   }
 }
 
 // Logout
 function logout() {
   localStorage.removeItem("admin_token");
-  window.location.href = "login.html";
+  window.location.href = "index.html";
 }
 
 // Preview file before upload — returns an HTML string

@@ -38,9 +38,9 @@ async function apiFetch(endpoint, options = {}, params = {}) {
 
   const response = await fetch(url, { ...options, headers });
 
-  if (response.status === 401 && !endpoint.includes("/login")) {
+  if (response.status === 401 && !endpoint.includes("/index")) {
     localStorage.removeItem("admin_token");
-    window.location.href = "login.html";
+    window.location.href = "index.html";
     throw new Error("Нэвтрэлт шаардлагатай");
   }
 
